@@ -1,27 +1,68 @@
 # Hi, I'm Mohammad Javad 👋
 
-Turning ideas into intelligent software.
+### AI Engineer • Backend Developer • Open Source Enthusiast
 
-## About Me
-
-I'm a software developer passionate about building intelligent systems, backend applications, and AI-powered solutions.
-
-Currently focused on:
-
-- Artificial Intelligence
-- Large Language Models (LLMs)
-- Backend Development
-- Automation
-- Computer Vision
+Building intelligent software with Python, FastAPI, LLMs and Computer Vision.
 
 ---
 
-## Tech Stack
+## 🚀 About Me
 
-Python • FastAPI • Flask • MySQL • SQLAlchemy • Git • Docker • Ollama • YOLO
+I'm passionate about designing intelligent systems that solve real-world problems.
+
+My interests include:
+
+- 🤖 Artificial Intelligence
+- 🧠 Large Language Models (LLMs)
+- ⚡ Backend Development
+- 👁️ Computer Vision
+- 🔧 Automation
+- 🌐 Web Applications
 
 ---
 
-## Current Goal
+## 🛠 Tech Stack
 
-Building high-quality AI software and open-source projects.
+### Languages
+
+Python • JavaScript • SQL • C++ 
+
+### Backend
+
+FastAPI • Flask • SQLAlchemy
+
+### AI / ML
+
+PyTorch • Transformers • Ollama 
+
+### Database
+
+MySQL • SQLite • SQLalchemy
+
+### Tools
+
+Git • Docker • Linux
+
+---
+
+## 📌 Featured Projects
+
+🔹 AI Incident Intelligence Platform *(Coming Soon)*
+
+An AI-powered platform for incident analysis, reporting, and decision support.
+
+More projects will be published soon.
+
+---
+
+## 📈 Current Focus
+
+- Building production-ready AI applications
+- Contributing to Open Source
+- Learning new technologies every day
+
+---
+
+## 📫 Contact
+
+- GitHub: https://github.com/chejavad
