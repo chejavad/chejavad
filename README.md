@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Mohammad Javad 👋
 
-<!--
-**chejavad/chejavad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Turning ideas into intelligent software.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a software developer passionate about building intelligent systems, backend applications, and AI-powered solutions.
+
+Currently focused on:
+
+- Artificial Intelligence
+- Large Language Models (LLMs)
+- Backend Development
+- Automation
+- Computer Vision
+
+---
+
+## Tech Stack
+
+Python • FastAPI • Flask • MySQL • SQLAlchemy • Git • Docker • Ollama • YOLO
+
+---
+
+## Current Goal
+
+Building high-quality AI software and open-source projects.
